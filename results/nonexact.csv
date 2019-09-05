@@ -1,0 +1,36 @@
+Model,Type,TP,FP,FN,Precision,Recall,F1
+APHP-Med Terminologies,Drug name,789,287,167,0.7333,0.8253,0.7766
+APHP-Med Supervised,Drug name,795,55,175,0.9353,0.8196,0.8736
+APHP-Med Supervised with features,Drug name,830,35,124,0.9595,0.8700,0.9126
+APHP-Med Supervised with features type 1,Drug name,834,42,124,0.9521,0.8706,0.9095
+I2B2 Terminologies,Drug name,1130,141,272,0.8891,0.8060,0.8455
+I2B2-Supervised,Drug name,1337,130,49,0.9114,0.9646,0.9373
+I2B2-Supervised with features,Drug name,1307,101,40,0.9283,0.9703,0.9488
+I2B2 Supervised with features type 1,Drug name,1276,144,74,0.8986,0.9452,0.9213
+I2B2 Supervised reduced dataset,Drug name,1265,124,127,0.9107,0.9088,0.9097
+I2B2 Supervised reduced dataset with features,Drug name,1233,82,116,0.9376,0.9140,0.9257
+I2B2 Supervised reduced dataset with features type 1,Drug name,1276,144,74,0.8986,0.9452,0.9213
+APHP-All Terminologies,Disease or disorder,1138,534,830,0.6806,0.5783,0.6253
+APHP-All Terminologies,Diagnostic proc.,940,216,2596,0.8131,0.2658,0.4007
+APHP-All Terminologies,Drug name,789,287,167,0.7333,0.8253,0.7766
+APHP-All Terminologies,Clinical sign,304,128,1408,0.7037,0.1776,0.2836
+APHP-All Terminologies,Therapeuthic proc.,384,117,1301,0.7665,0.2279,0.3513
+APHP-All Terminologies,Overall,3555,1282,6302,0.7350,0.3607,0.4839
+APHP-All Supervised,Disease or disorder,1529,354,432,0.8120,0.7797,0.7955
+APHP-All Supervised,Diagnostic proc.,3104,401,451,0.8856,0.8731,0.8793
+APHP-All Supervised,Drug name,796,78,169,0.9108,0.8249,0.8657
+APHP-All Supervised,Clinical sign,1266,341,413,0.7878,0.7540,0.7705
+APHP-All Supervised,Therapeuthic proc.,1378,209,422,0.8683,0.7656,0.8137
+APHP-All Supervised,Overall,8073,1383,1887,0.8537,0.8105,0.8316
+APHP-All Supervised with features,Disease or disorder,1512,307,401,0.8312,0.7904,0.8103
+APHP-All Supervised with features,Diagnostic proc.,3077,360,425,0.8953,0.8786,0.8869
+APHP-All Supervised with features,Drug name,850,67,107,0.9269,0.8882,0.9072
+APHP-All Supervised with features,Clinical sign,1321,351,374,0.7901,0.7794,0.7847
+APHP-All Supervised with features,Therapeuthic proc.,1272,249,380,0.8363,0.7700,0.8018
+APHP-All Supervised with features,Overall,8032,1334,1687,0.8576,0.8264,0.8417
+APHP-All Supervised with features type 1,Disease or disorder,1518,336,395,0.8188,0.7935,0.8059
+APHP-All Supervised with features type 1,Diagnostic proc.,3027,313,489,0.9063,0.8609,0.8830
+APHP-All Supervised with features type 1,Drug name,848,78,108,0.9158,0.8870,0.9012
+APHP-All Supervised with features type 1,Clinical sign,1298,309,389,0.8077,0.7694,0.7881
+APHP-All Supervised with features type 1,Therapeuthic proc.,1286,250,382,0.8372,0.7710,0.8027
+APHP-All Supervised with features type 1,Overall,7977,1286,1763,0.8612,0.8190,0.8396

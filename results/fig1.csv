@@ -1,0 +1,7 @@
+Entity,fmu_Hybrid system,fmu_Terminologies,fmu_biGRU-CRF,fsig_Hybrid system,fsig_biGRU-CRF
+All types,69.5,32.5,67.1,0.21,0.31
+Drug name,85.9,75.0,81.5,0.55,0.82
+Clinical sign or symptom,59.9,15.7,55.2,0.18,0.93
+Disease or disorder,62.4,30.9,59.5,0.66,0.83
+Diagnostic procedure or test,77.7,30.4,75.9,0.09,0.46
+Therapeuthic procedure,60.2,16.6,61.3,0.41,0.31
